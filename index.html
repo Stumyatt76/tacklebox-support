@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tacklebox — Support</title>
+<style>
+  :root {
+    --bg: #0e1a1e;
+    --surface: #15272d;
+    --ink: #f3eee4;
+    --muted: #9bb0b3;
+    --brass: #c9a24b;
+    --teal: #57b3a6;
+    --hairline: rgba(243,238,228,0.12);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 22px 72px; }
+  header { border-bottom: 1px solid var(--hairline); padding-bottom: 24px; margin-bottom: 32px; }
+  .eyebrow { color: var(--brass); font-size: 12px; letter-spacing: 1.6px; font-weight: 700; text-transform: uppercase; }
+  h1 { font-size: 30px; margin: 6px 0 4px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; color: var(--ink); }
+  p { color: var(--ink); }
+  .lede { color: var(--muted); font-size: 17px; }
+  a { color: var(--teal); }
+  .contact {
+    background: var(--surface); border: 1px solid var(--hairline);
+    border-radius: 14px; padding: 20px 22px; margin: 24px 0;
+  }
+  .contact strong { color: var(--brass); }
+  .faq { margin-top: 8px; }
+  .faq details {
+    border-bottom: 1px solid var(--hairline); padding: 14px 0;
+  }
+  .faq summary { cursor: pointer; font-weight: 600; font-size: 16px; list-style: none; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::before { content: "＋"; color: var(--brass); margin-right: 10px; font-weight: 700; }
+  .faq details[open] summary::before { content: "－"; }
+  .faq p { color: var(--muted); margin: 10px 0 2px; }
+  footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Tacklebox</div>
+    <h1>Support</h1>
+    <p class="lede">Tacklebox is a private fishing app for logging your catches and reading the water. If you need a hand, you're in the right place.</p>
+  </header>
+
+  <div class="contact">
+    <p style="margin:0 0 4px;"><strong>Get in touch</strong></p>
+    <p style="margin:0;">Email <a href="mailto:support@caddro.co.uk">support@caddro.co.uk</a> and we'll get back to you, usually within two to three days. It helps to include your device model and iOS version.</p>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details>
+      <summary>Do I need an account to use Tacklebox?</summary>
+      <p>No. Tacklebox has no account and no login. Everything you record is stored on your device and belongs to you.</p>
+    </details>
+    <details>
+      <summary>Is there a subscription?</summary>
+      <p>No. Tacklebox is a one-time paid download with full access. There are no subscriptions and no in-app purchases — every feature is included.</p>
+    </details>
+    <details>
+      <summary>Is my data private?</summary>
+      <p>Yes. There is no social feed and no advertising. Your catches and swim locations stay on your device, with optional backup to your own iCloud if you turn it on.</p>
+    </details>
+    <details>
+      <summary>How do I log a catch?</summary>
+      <p>Tap the + button on the tab bar, add a photo, then record the species, weight, rig and bait. Tacklebox stamps the weather at the time automatically, and you can tap your saved rigs and baits instead of typing.</p>
+    </details>
+    <details>
+      <summary>How do I identify a species from a photo?</summary>
+      <p>When adding a catch, choose the species identification option on your photo to get suggestions, then confirm the match.</p>
+    </details>
+    <details>
+      <summary>Does Tacklebox work offline?</summary>
+      <p>Yes. Logging catches, sessions and waters works fully offline on the bank. Live conditions — tides, river levels and weather — need an internet connection to update.</p>
+    </details>
+    <details>
+      <summary>How do I back up my catches?</summary>
+      <p>Turn on iCloud sync in Settings. Your data is backed up privately to your own iCloud account, so it moves with you to a new device.</p>
+    </details>
+    <details>
+      <summary>How do I edit or delete a catch?</summary>
+      <p>Open any catch to edit its details, or delete it from the same screen. Because there is no account, deleting a record removes it from your device.</p>
+    </details>
+  </div>
+
+  <h2>Privacy</h2>
+  <p style="color:var(--muted);">Tacklebox keeps your fishing record on your device. It does not require an account, does not run ads, and does not sell your data. Optional iCloud backup uses your personal iCloud account. Live conditions features send your approximate location to weather and tide services to fetch local data; your precise swim location is never stored or shared.</p>
+
+  <footer>
+    © 2026 Myatt Management Services Limited. Tacklebox is an independent app and is not affiliated with Apple Inc.
+  </footer>
+</div>
+</body>
+</html>
